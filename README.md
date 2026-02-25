@@ -1,3 +1,5 @@
+<img width="400" height="400" alt="ModularToastsLogo" src="https://github.com/user-attachments/assets/3d1e74bd-a8bc-4a47-8c61-1c4c7a2d646d" />
+
 Modular Toasts provides a simple API to create and send custom notifications.
 
 Important: Two-Jar System
